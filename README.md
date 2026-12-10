@@ -8,8 +8,10 @@ admin approves new businesses.
 Built as the group project for CIS 444 Web Programming (Fall 2026).
 
 ## Team
-
 - Joshua Clemens
+- Robert Dollete
+- Ethan Delacruz
+- Chima Ohaechesi
 
 ## Built with
 HTML, CSS, JavaScript, PHP, MySQL (run locally with MAMP)
